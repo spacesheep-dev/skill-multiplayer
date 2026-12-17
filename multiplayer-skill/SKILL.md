@@ -13,6 +13,8 @@ A random room per visit separates people who open the same link. Default plain l
 
 An embedded frame can change its URL while the address bar stays unchanged. Build Invite from the canonical public page URL supplied by the host, preserving the space path. Set the private selector there when needed. Read the room from the game query. In a frame, use the referrer as the invite base only if it includes the full expected page path on a trusted origin. Fall back to the configured public URL if it is empty or origin-only. Show a copyable link and verify that reopening it in another browser joins the intended room. Check that the host forwards the selector to the game.
 
+Check that the page's visibility supports rooms before deploying: Spacesheep doesn't run multiplayer on a Public page. The page's owner chooses where it goes; don't change an existing page's access without them. Once deployed, verify two authorized clients join on the deployed URL.
+
 Check that the deployed worker has ROOM and SPACE_ID. In the existing fetch handler, route the WebSocket upgrade before static files. Authorize the viewer for the match and derive a canonical matchId before forwarding. Use the same key for every player in that match.
 
 ```js

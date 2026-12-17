@@ -7,6 +7,12 @@ and this skill adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-17
+
+### Added
+
+- Check that the page's visibility supports rooms before deploying: multiplayer doesn't run on a Public page.
+
 ## [1.0.0] - 2026-12-17
 
 ### Added
@@ -17,5 +23,6 @@ and this skill adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.h
 - Two-player frame-time checks with a pose-only ghost client, and a p99 comparison against the live build before deploying.
 - Debugging a remote-light fault one piece at a time with URL switches, on the target GPU.
 
-[unreleased]: https://github.com/spacesheep-dev/skill-multiplayer/compare/v1.0.0...HEAD
+[unreleased]: https://github.com/spacesheep-dev/skill-multiplayer/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/spacesheep-dev/skill-multiplayer/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/spacesheep-dev/skill-multiplayer/releases/tag/v1.0.0
