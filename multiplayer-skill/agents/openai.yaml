@@ -1,4 +1,4 @@
 interface:
-  display_name: "Spacesheep Multiplayer"
+  display_name: "Multiplayer"
   short_description: "Sync players and shared actions in Spacesheep rooms"
   default_prompt: "Use $multiplayer-skill to build and test a shared Spacesheep room."
