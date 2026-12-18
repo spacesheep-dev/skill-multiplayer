@@ -1,4 +1,4 @@
-# Spacesheep multiplayer
+# Multiplayer
 
 Build or debug real-time multiplayer in Spacesheep Worker spaces. Use for room joins, independent player movement, shared interactions, late joins, reconnects and host changes across clients.
 

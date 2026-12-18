@@ -3,7 +3,7 @@ name: multiplayer-skill
 description: Build or debug real-time multiplayer in Spacesheep Worker spaces. Use for room joins, independent player movement, shared interactions, late joins, reconnects and host changes across clients.
 license: MIT
 ---
-# Spacesheep multiplayer
+# Multiplayer
 
 Start with one interaction. Decide who may change it, who must see it and whether it survives the last player leaving. Keep local input independent of network round trips.
 
